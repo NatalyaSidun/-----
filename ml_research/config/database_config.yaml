@@ -1,0 +1,28 @@
+# Database Configuration
+# This file contains connection settings for the MetalRinok database
+# Update with your actual database credentials
+
+database:
+  host: localhost
+  port: 3306
+  database: metal_rinok  # Update with actual database name
+  username: your_username
+  password: your_password
+  charset: utf8mb4
+  
+# Connection pooling
+pool:
+  pool_size: 5
+  max_overflow: 10
+  pool_timeout: 30
+
+# Query settings
+queries:
+  fetch_size: 1000
+  timeout: 30
+
+
+
+
+
+
