@@ -12,6 +12,7 @@ build/
 # Virtual Environment
 venv_metalrinok/
 venv/
+.venv/
 ENV/
 env/
 
